@@ -49,7 +49,7 @@ const DownNav = () => {
                 {l.label}
               </Link>
             ))}
-            <a href="#">Become an agent</a>
+            <a href="/">Become an agent</a>
           </div>
         </div>
 
@@ -57,7 +57,7 @@ const DownNav = () => {
           <h4 className="footer-heading">Discovery</h4>
           <div className="footer-links">
             {regions.map((r) => (
-              <a key={r} href="#">
+              <a key={r} href="/">
                 {r}
               </a>
             ))}
